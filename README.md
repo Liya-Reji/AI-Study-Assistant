@@ -25,9 +25,8 @@ The application provides an interactive interface where users can ask questions 
 
 ### Application Interface
 
-![AI Study Assistant Home Page](<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/7f011ea2-0ce3-4a94-8302-2aa8c33145c7" />
-)
 
+![AI Study Assistant Home Page](https://github.com/user-attachments/assets/7f011ea2-0ce3-4a94-8302-2aa8c33145c7)
 ### AI-Generated Response
 
 ![AI Generated Response]()<img width="1910" height="1012" alt="image" src="https://github.com/user-attachments/assets/c5de08aa-e1a5-40a6-a597-b972291096d8" />
